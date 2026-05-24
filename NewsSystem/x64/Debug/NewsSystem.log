@@ -1,0 +1,15 @@
+﻿  MyForm.cpp
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\News.h(1,1): warning C4828: The file contains a character starting at offset 0x646 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\News.h(1,1): warning C4828: The file contains a character starting at offset 0x649 that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\News.h(1,1): warning C4828: The file contains a character starting at offset 0x64a that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\News.h(1,1): warning C4828: The file contains a character starting at offset 0x64d that is illegal in the current source character set (codepage 65001).
+  (compiling source file 'MyForm.cpp')
+  
+  MyForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  NewsSystem.vcxproj -> C:\Users\malyt\source\repos\NewsSystem\x64\Debug\NewsSystem.exe

@@ -1,0 +1,78 @@
+  NewsSystem.MyForm.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly NewsSystem, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class NewsSystem.Journalist: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(System.String, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Properties:
+    System.String Patronymic 'get set' : 
+    System.String Name 'get set' : 
+    System.String Surname 'get set' : 
+  Methods:
+    get_Surname(): PrivateScope, Public, HideBySig, SpecialName
+    set_Surname(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Name(): PrivateScope, Public, HideBySig, SpecialName
+    set_Name(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Patronymic(): PrivateScope, Public, HideBySig, SpecialName
+    set_Patronymic(String): PrivateScope, Public, HideBySig, SpecialName
+    GetFullName(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    SetJournalistData(String, String, String): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class NewsSystem.News: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :NewsSystem.Journalist
+    Void .ctor(Int32, System.DateTime, System.String, System.String, System.String, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Content 'get set' : 
+    System.String Category 'get set' : 
+    System.DateTime Date 'get set' : 
+    Int32 Id   'get set' : 
+  Methods:
+    get_Id(): PrivateScope, Public, HideBySig, SpecialName
+    set_Id(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_Date(): PrivateScope, Public, HideBySig, SpecialName
+    set_Date(DateTime): PrivateScope, Public, HideBySig, SpecialName
+    get_Category(): PrivateScope, Public, HideBySig, SpecialName
+    set_Category(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Content(): PrivateScope, Public, HideBySig, SpecialName
+    set_Content(String): PrivateScope, Public, HideBySig, SpecialName
+    GetFullName(): PrivateScope, Public, Virtual, HideBySig
+    ToShortString(): PrivateScope, Public, HideBySig
+Class NewsSystem.NewsDatabase: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    LoadAll(): PrivateScope, Public, HideBySig
+    Add(News): PrivateScope, Public, HideBySig
+    Delete(Int32): PrivateScope, Public, HideBySig
+    EditContent(Int32, DateTime, String, String): PrivateScope, Public, HideBySig
+    EditJournalist(Int32, String, String, String): PrivateScope, Public, HideBySig
+    GetByPeriod(DateTime, DateTime): PrivateScope, Public, HideBySig
+    GetStatsByCategory(DateTime, DateTime): PrivateScope, Public, HideBySig
+    GetStatsByJournalist(DateTime, DateTime): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class NewsSystem.AddEditForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(NewsSystem.News, NewsSystem.NewsDatabase): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class NewsSystem.ReportForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(NewsSystem.NewsDatabase): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class NewsSystem.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName

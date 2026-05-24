@@ -1,0 +1,3 @@
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\x64\Debug\NewsSystem.vcxproj.AssemblyReference.cache
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\x64\Debug\NewsSystem.MyForm.resources
+C:\Users\malyt\source\repos\NewsSystem\NewsSystem\x64\Debug\NewsSystem.vcxproj.GenerateResource.cache
